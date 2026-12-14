@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Star Wars: The Mandalorian | Contacts</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Source+Sans+3:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <link rel="stylesheet" href="../assets/css/style.css">
+        <link rel="icon" type="image/x-icon" href="../img/icon_main.png">
+        <meta charset="utf-8">
+        <meta name="description" content="Site dedicated to the story of The Mandalorian series and its heroes">
+        <meta name="keywords" content="Star Wars, StarWars, Mandalorian, The Mandalorian, Grogu, Din Djarin, This Is The Way">
+        <meta name="autor" content="Sergei Stepanenkov">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+
+    <body id="top">
+        <header>
+            <div class="headimage" role="img", aria-label="The mandalorian logo"></div>
+            <hr>
+            <span class="headerlink">
+                <a href="https://www.disneyplus.com/series/the-mandalorian/3jLIGMDYINqD?cid=DTCI-Synergy-StarWars-Site-Acquisition-Originals-US-StarWars-Mandalorian-EN-SingleHero-StarWars_Mandalorian_SingleHero-NA" target="_blank">Watch on Disney+</a>
+                <a href="https://youtu.be/Znsa4Deavgg?si=kvtQSsR006rvwOLa" target="_blank">Trailer</a>
+            </span>
+            <hr>
+        </header>
+        <nav>
+            <a href="../index.html">Main</a>
+            <div class="nav-item">
+                <a href="../pages/characters.html">Characters</a>
+                <ul class="submenu">
+                    <li><a href="../pages/characters.html#table_characters">main</a></li>
+                    <li><a href="../pages/characters.html#all_characters">all</a></li>
+                </ul>
+            </div>
+            <a href="../pages/planets.html">Planets</a>
+            <a href="../pages/weapons.html">Weapons</a>
+            <a href="../pages/vehicles.html">Vehicles</a>
+            <a class="activemenu" href="../pages/contact.html"><strong>Contact us</strong></a>
+        </nav>
+        <hr>
+        <a class="back-to-top" href="#top">Top</a>
+
+        <main class="single-column">
+            <h1>Contact us</h1>
+            <p>To contact us please fill in the following form:</p>
+            <form action="#" method="post" enctype="multipart/form-data">
+                <fieldset>
+                    <legend>Personal info</legend>
+
+                    <label for="name">Name:</label>
+                    <br>
+                    <input
+                        class="form-control"
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        required
+                        autocomplete="off"
+                        autofocus
+                    >
+                    <br><br>
+
+                    <label for="surname">Surname:</label>
+                    <br>
+                    <input
+                        class="form-control"
+                        type="text"
+                        id="surname"
+                        name="surname"
+                        placeholder="Enter your surname"
+                        required
+                        autocomplete="off"
+                    >
+                    <br><br>
+
+                    <label for="birthday">Birthday:</label>
+                    <br>
+                    <input
+                        class="form-control"
+                        type="date"
+                        id="birthday"
+                        name="birthday"
+                        required
+                        autocomplete="off"
+                    >
+                </fieldset>
+                <br>
+
+                <fieldset>
+                    <legend>Gender</legend>
+
+                    <label>
+                        <input
+                            class="form-check-input"
+                            type="radio"
+                            name="gender"
+                            value="femenine"
+                        >
+                        Femenine
+                    </label>
+                    <br>
+                    <label>
+                        <input
+                            class="form-check-input"
+                            type="radio"
+                            name="gender"
+                            value="masculine"
+                        >
+                        Masculine
+                    </label>
+                    <br>
+                    <label>
+                        <input
+                            class="form-check-input"
+                            type="radio"
+                            name="gender"
+                            value="non-binary"
+                        >
+                        Non-binary
+                    </label>
+                    <br>
+                    <label>
+                        <input
+                            class="form-check-input"
+                            type="radio"
+                            name="gender"
+                            value="nan"
+                            checked
+                        >
+                        Prefer not to mention
+                    </label>
+                </fieldset>
+                <br>
+
+                <fieldset>
+                    <legend>Favorite season</legend>
+
+                    <label for="season">Choose number of the season:</label>
+                    <br>
+                    <input
+                        class="form-control"
+                        type="number"
+                        id="season"
+                        name="season"
+                        value="1"
+                        step="1"
+                        min="1"
+                        max="3"
+                    >
+                </fieldset>
+                <br>
+
+                <fieldset>
+                    <legend>Favorite character</legend>
+
+                    <label for="character">Choose character from the list:</label>
+                    <br>
+                    <select
+                        class="form-select"
+                        id="character"
+                        name="character"
+                    >
+                        <option value="" selected disabled>
+                            Choose an option
+                        </option>
+
+                        <option value="mandalorian">Mandalorian</option>
+                        <option value="grogu">Grogu</option>
+                        <option value="cara">Cara Dune</option>
+                        <option value="ahsoka">Ahsoka Tano</option>
+                        <option value="boba">Boba Fett</option>
+                        <option value="luke">Luke Skywalker</option>
+                        <option value="armorer">The Armorer</option>
+                        <option value="r2d2">R2-D2</option>
+                        <option value="bokatan">Bo-Katan Kryze</option>
+                        <option value="greef">Greef Karga</option>
+                        <option value="moff">Moff Gideon</option>
+                        <option value="kuiil">Kuiil</option>
+                        <option value="ig11">IG-11</option>
+                        <option value="pershing">Doctor Pershing</option>
+                        <option value="zero">Q9-0 (Zero)</option>
+                        <option value="migs">Migs Mayfeld</option>
+                        <option value="burg">Burg</option>
+                        <option value="qin">Qin</option>
+                    </select>
+                </fieldset>
+                <br>
+
+                <fieldset>
+                    <legend>Favorite starship</legend>
+
+                    <label for="starship">Choose starship from the list:</label>
+                    <br>
+                    <input
+                        class="form-control"
+                        id="starship"
+                        list="starships"
+                        name="starship"
+                    >
+                    <datalist id="starships">
+                        <option value="Boba Fett's starship">
+                        <option value="Cobb Vanth's speeder">
+                        <option value="Fang Fighter">
+                        <option value="Imperial Assault Carrier">
+                        <option value="Imperial Troop Transport (ITT)">
+                        <option value="Juggernaut Transport Vehicle">
+                        <option value="Keelboat">
+                        <option value="Mandalorian Gauntlet starfighter">
+                        <option value="Naboo N-1 Starfighter">
+                        <option value="New Republic prison ship">
+                        <option value="Outer Rim speeder bike">
+                        <option value="Shydopp Pirate Skiff">
+                        <option value="Speeder Bike">
+                        <option value="TIE Interceptor">
+                        <option value="Trexler Marauder">
+                        <option value="X-wing Starfighter">
+                    </datalist>
+                </fieldset>
+                <br>
+
+                <fieldset>
+                    <legend>Contact info</legend>
+
+                    <label for="email">Email:</label>
+                    <br>
+                    <input
+                        class="form-control"
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your Email"
+                        required
+                        autocomplete="on"
+                    >
+                    <br><br>
+
+                    <label for="phone">Phone:</label>
+                    <br>
+                    <input
+                        class="form-control"
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="+54 9 11 1234 5678"
+                        autocomplete="on"
+                    >
+                </fieldset>
+                <br>
+
+                <fieldset>
+                    <legend>Type of inquiry</legend>
+                    
+                    <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="suggestion"
+                        name="suggestion"
+                        value="suggestion"
+                        checked
+                    >
+                    <label for="suggestion">Suggestion</label>
+
+                    <br>
+
+                    <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="complaint"
+                        name="complaint"
+                        value="complaint"
+                    >
+                    <label for="complaint">Complaint</label>
+
+                    <br>
+
+                    <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="support"
+                        name="support"
+                        value="support"
+                    >
+                    <label for="support">Support</label>
+                </fieldset>
+                <br>
+
+                <fieldset>
+                    <legend>Your Message</legend>
+
+                    <label for="subject">Subject:</label>
+                    <br>
+                    <input
+                        class="form-control"
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="Subject of your message"
+                        required
+                        autocomplete="off"
+                    >
+                    <br><br>
+
+                    <label for="message">Message:</label>
+                    <br>
+                    <textarea
+                        class="form-control"
+                        id="message"
+                        name="message"
+                        rows="5"
+                        cols="30"
+                        placeholder="Enter your message here"
+                        required
+                    ></textarea>
+                </fieldset>
+                <br>
+                
+                <fieldset>
+                    <legend>Additional info</legend>
+                    <label for="info">Here you can attach file with additional info (crash logs, screenshots, etc.)</label>
+                    <br><br>
+                    <input
+                        class="form-control"
+                        type="file"
+                        id="info"
+                        name="info"
+                        accept="video/*,image/*,text/*"
+                    >
+                </fieldset>
+                <br>
+
+                <input
+                    class="btn btn-primary"
+                    type="submit"
+                    value="Send"
+                >
+
+                <input
+                    class="btn btn-outline-secondary"
+                    type="reset"
+                    value="Clear"
+                >
+
+            </form>
+        </main>
+        
+        <footer>
+            <hr>
+            <a href="https://www.tiktok.com/@starwars" target="_blank"><img src="../img/icon_tiktok.png" alt="TikTok Icon" height="30"></a>
+            <a href="https://www.instagram.com/starwars/" target="_blank"><img src="../img/icon_instagram.png" alt="Instagram Icon" height="30"></a>
+            <a href="https://twitter.com/starwars" target="_blank"><img src="../img/icon_x.png" alt="X Icon" height="30"></a>
+            <a href="https://www.facebook.com/StarWars" target="_blank"><img src="../img/icon_facebook.png" alt="Facebook Icon" height="30"></a>
+            <a href="https://www.youtube.com/user/starwars" target="_blank"><img src="../img/icon_youtube.png" alt="YouTube Icon" height="30"></a>
+            <a href="https://www.disneyplus.com/series/the-mandalorian/3jLIGMDYINqD?cid=DTCI-Synergy-StarWars-Site-Acquisition-Originals-US-StarWars-Mandalorian-EN-SingleHero-StarWars_Mandalorian_SingleHero-NA" target="_blank"><img src="../img/icon_disney.png" alt="Disney+ Icon" height="30"></a>
+        </footer>
+    </body>
+</html>

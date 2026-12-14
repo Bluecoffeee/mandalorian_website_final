@@ -1,0 +1,619 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    letter-spacing: 0.03em;
+    color: #e8e8e8;
+    background: rgb(18, 18, 18) url("../../img/mandalorian_poster_back.jpg") no-repeat fixed center center / cover;
+    background-color: rgb(18, 18, 18);
+    background-image: url("../../img/mandalorian_poster_back.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+    text-align: left;
+}
+
+main > article + aside {
+    border-left: 1px solid #ffde96;
+    padding-left: 1rem;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Orbitron", sans-serif;
+    color: gold;
+}
+
+p {
+    margin: 0 0 1em 0;
+    padding: 0.25em 0;
+}
+
+h1 {
+    text-align: center;
+    text-shadow: 2px 2px 3px grey;
+}
+
+h2 {
+    text-align: center;
+}
+
+h1 + p {
+    letter-spacing: 0.05em;
+}
+
+hr {
+    margin: 0;
+    border: 0;
+    height: 1px;
+    opacity: 1;
+    background-color: #ffde96;
+}
+
+header {
+    background-color: rgb(0, 0, 0);
+}
+
+blockquote {
+    margin: 1rem 0;
+    padding: 0.75rem 1rem;
+    border-left: 3px solid #ffde96;
+}
+
+blockquote::before {
+    content: "✦ ";
+    color: gold;
+}
+
+a {
+    color: forestgreen;
+}
+
+a:visited {
+    color: #8fbf9f;
+}
+
+a:focus {
+    color: rgb(45, 145, 181);
+}
+
+a:hover {
+    color: rgb(45, 181, 179);
+}
+
+a:active {
+    color: rgb(255, 157, 1);
+}
+
+ol li {
+    list-style-type: decimal-leading-zero;
+}
+
+ul li {
+    list-style-type: circle;
+    list-style-image: url("../../img/death-star.svg");
+}
+
+.headimage {
+    height: 230px;
+    margin: 0;
+    background-color: rgb(0, 0, 0);
+    background-image: url("../../img/the_mandalorian_logo_white.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: contain;
+    background-attachment: scroll;
+    overflow: hidden;
+}
+
+.headerlink {
+    display: block;
+    text-align: center;
+    padding: 0.5rem 1rem;
+    background-color: rgb(0, 0, 0);
+}
+
+.headerlink > a {
+    color: antiquewhite;
+    padding: 0 0.5rem 0
+}
+
+.headerlink > a:visited {
+    color: #b3bf8f;
+}
+
+.headerlink > a:focus {
+    color: rgb(45, 145, 181);
+}
+
+.headerlink > a:hover {
+    color: rgb(45, 181, 179);
+}
+
+.headerlink > a:active {
+    color: rgb(255, 157, 1);
+}
+
+#gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 10px;
+    width: 100%;
+}
+
+#gallery figure {
+    width: auto;
+    height: auto;
+    box-sizing: border-box;
+    float: none;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 0;
+    background-color: #a2a2a27a;
+}
+
+#gallery figure img {
+    display: block;
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border: 2px solid #d1ab01;
+}
+
+#gallery figure:hover {
+    outline: #a2a2a27a solid 1px;
+    background-color: #e7e7e730;
+}
+
+/* #gallery figure:nth-child(3n) {
+    background-color: rgb(90, 90, 90);
+} */
+
+#screen-time-table {
+    width: 95%;
+    max-width: 52rem;
+    margin: 0 auto;
+    overflow: auto;
+    padding: 0.5rem;
+    /* border: 1px solid #ffde96; */
+}
+
+#screen-time-table tbody tr:first-child {
+    font-weight: 700;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px double #d1ab01;
+}
+
+th,
+td {
+    padding: 0.45rem 0.65rem;
+    margin: 0;
+    border: 1px solid #8a7340;
+    text-align: left;
+}
+
+thead th {
+    background-color: rgb(0, 0, 0);
+    color: gold;
+}
+
+tbody tr:nth-child(2n+1) {
+    background-color: rgb(255, 219, 153);
+    color: #1a1a1a;
+}
+
+caption {
+    caption-side: top;
+}
+
+aside img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: auto;
+    border: 1px black solid;
+}
+
+section img {
+    display: block;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    margin: 1rem auto;
+}
+
+form {
+    max-width: 40rem;
+    margin: 1rem auto 2rem auto;
+    padding: 1rem 1.25rem;
+    border: 1px solid #ffde96;
+    border-radius: 8px;
+    background-color: rgb(24, 24, 24);
+}
+
+fieldset {
+    margin: 0 0 1rem 0;
+    padding: 0.75rem 1rem;
+    border: 1px dashed #8a7340;
+}
+
+legend {
+    color: gold;
+    padding: 0 0.4rem;
+}
+
+.btn-primary {
+    background-color: forestgreen;
+    border-color: forestgreen;
+}
+
+.all_characters a::after {
+    content: " <--";
+    visibility: hidden;
+}
+
+.all_characters a:hover::after {
+    content: " <--";
+    color: green;
+    visibility: visible;
+}
+
+.media-block iframe,
+.media-block video,
+.media-block audio {
+    display: block;
+    width: 100%;
+    max-width: 35rem;
+    margin: 0 auto 1.25rem auto;
+}
+
+.media-block video {
+    aspect-ratio: 16 / 9;
+    height: auto;
+    object-fit: contain;
+    background-color: rgb(0, 0, 0);
+}
+
+.media-block audio {
+    height: 2.5rem;
+}
+
+.media-block h2 ~ h2 {
+    margin-top: 1.75rem;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 0.5rem 1.5rem;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background-color: rgb(0, 0, 0);
+    border-top: 1px solid #ffde96;
+    border-bottom: 1px solid #ffde96;
+    color: aquamarine;
+    text-align: center;
+}
+
+.nav-item {
+    position: relative;
+    display: inline-block;
+}
+
+.submenu {
+    position: absolute;
+    left: 0;
+    top: 100%;
+    z-index: 200;
+    display: none;
+    min-width: 9rem;
+    margin: 0;
+    padding: 0.5rem 0;
+    list-style: none;
+    background-color: rgb(0, 0, 0);
+    border: 1px solid #ffde96;
+    text-align: left;
+}
+
+.nav-item:hover .submenu,
+.nav-item:focus-within .submenu {
+    display: block;
+}
+
+.submenu li {
+    list-style: none;
+}
+
+.submenu a {
+    display: block;
+    padding: 0.35rem 0.85rem;
+}
+
+.back-to-top {
+    position: fixed;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    z-index: 300;
+    padding: 0.4rem 0.75rem;
+    background-color: rgb(0, 0, 0);
+    border: 1px solid #ffde96;
+    color: antiquewhite;
+    text-decoration: none;
+}
+
+#table_characters,
+#all_characters {
+    scroll-margin-top: 4.5rem;
+}
+
+main {
+    background-color: rgba(18, 18, 18, 0.78);
+    position: static;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    overflow: auto;
+}
+
+main > aside {
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: 280px;
+    order: 1;
+    max-width: 320px;
+}
+
+main > aside.all_characters {
+    flex-basis: 22rem;
+    max-width: 24rem;
+}
+
+main > article {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    min-width: 16rem;
+    order: 0;
+}
+
+main > section {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    min-width: 16rem;
+    order: 2;
+    align-self: stretch;
+}
+
+main > .media-block {
+    flex-basis: 100%;
+    order: 3;
+}
+
+main.topic-page > .topic-intro {
+    flex: 1 1 18rem;
+    order: 0;
+    max-width: 22rem;
+}
+
+main.topic-page > .topic-grid {
+    flex: 2 1 0;
+    order: 1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    align-self: stretch;
+    min-width: 16rem;
+}
+
+main.topic-page > .under-construction {
+    flex-basis: 100%;
+    order: 3;
+    max-width: 48rem;
+}
+
+.topic-grid article {
+    padding: 1rem;
+    border: 1px solid #8a7340;
+    border-radius: 8px;
+    background-color: rgb(24, 24, 24);
+}
+
+.topic-grid h2 {
+    margin-top: 0;
+    font-size: 1.15rem;
+}
+
+main.single-column {
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+    justify-content: flex-start;
+}
+
+main.single-column > h1,
+main.single-column > p,
+main.single-column > form {
+    width: min(100%, 40rem);
+    max-width: 40rem;
+    margin-left: auto;
+    margin-right: auto;
+    align-self: center;
+}
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 0.75rem;
+    padding: 1rem;
+    background-color: rgb(0, 0, 0);
+}
+
+footer img {
+    filter: invert(1) sepia(1) saturate(2) hue-rotate(10deg);
+}
+
+@media (max-width: 1100px) {
+    main > aside {
+        flex-basis: 200px;
+        max-width: 220px;
+    }
+
+    #gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    main {
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+    }
+
+    main > aside,
+    main > aside.all_characters,
+    main > section,
+    main > article,
+    main.topic-page > .topic-intro,
+    main.topic-page > .under-construction {
+        flex-basis: auto;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    main.topic-page > .topic-grid {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    #gallery {
+        grid-template-columns: 1fr;
+    }
+
+    #screen-time-table {
+        overflow: visible;
+        width: 100%;
+    }
+
+    #screen-time-table thead {
+        display: none;
+    }
+
+    #screen-time-table table,
+    #screen-time-table tbody,
+    #screen-time-table tr,
+    #screen-time-table td {
+        display: block;
+        width: 100%;
+    }
+
+    #screen-time-table tr {
+        margin-bottom: 1rem;
+        border: 1px solid #8a7340;
+    }
+
+    #screen-time-table td::before {
+        display: block;
+        font-weight: 700;
+    }
+
+    #screen-time-table td:nth-child(1)::before {
+        content: "Character";
+    }
+
+    #screen-time-table td:nth-child(2)::before {
+        content: "Season 1";
+    }
+
+    #screen-time-table td:nth-child(3)::before {
+        content: "Season 2";
+    }
+
+    #screen-time-table td:nth-child(4)::before {
+        content: "Season 3";
+    }
+}
+
+#gallery figure {
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    z-index: 2;
+    display: inline-block;
+    padding: 0.15rem 0.45rem;
+    background-color: rgb(0, 0, 0);
+    border: 1px dashed gold;
+    color: gold;
+    font-size: 0.75rem;
+}
+
+nav a {
+    color: lightgreen;
+    text-decoration: none;
+}
+
+nav > a {
+    color: lightgreen;
+    padding: 0.25rem 0.5rem;
+}
+
+nav a:hover,
+nav a:focus {
+    color: greenyellow;
+}
+
+nav a:active {
+    color: yellow;
+}
+
+nav a.activemenu {
+    color: powderblue;
+}
+
+nav a.activemenu:visited {
+    color: powderblue;
+}

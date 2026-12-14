@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Icon: death-star
+  Set: IconPark Outline
+  Author: ByteDance (https://github.com/bytedance/IconPark)
+  License: Apache 2.0 (https://github.com/bytedance/IconPark/blob/master/LICENSE)
+  Source: https://iconify.design
+-->
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 48 48"
+     width="16"
+     height="16">
+  <title>Death Star Icon</title>
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/"
+             xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="">
+        <dc:title>Death Star Icon</dc:title>
+        <dc:description>A stylized representation of the Death Star, a fictional space station from the Star Wars franchise, suitable for use in sci-fi themed designs or as a symbol for power and technology.</dc:description>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>ByteDance</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:source>https://github.com/bytedance/IconPark</dc:source>
+        <dc:rights>
+          <cc:Agent>
+            <dc:title>ByteDance</dc:title>
+          </cc:Agent>
+        </dc:rights>
+        <cc:license rdf:resource="https://github.com/bytedance/IconPark/blob/master/LICENSE"/>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>Death-Star</rdf:li>
+            <rdf:li>Star-Wars</rdf:li>
+            <rdf:li>space-station</rdf:li>
+            <rdf:li>sci-fi</rdf:li>
+            <rdf:li>icon</rdf:li>
+            <rdf:li>symbol</rdf:li>
+            <rdf:li>power</rdf:li>
+            <rdf:li>technology</rdf:li>
+            <rdf:li>galaxy</rdf:li>
+            <rdf:li>battle</rdf:li>
+            <rdf:li>war</rdf:li>
+            <rdf:li>fiction</rdf:li>
+            <rdf:li>movie</rdf:li>
+            <rdf:li>franchise</rdf:li>
+            <rdf:li>logo</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="https://github.com/bytedance/IconPark/blob/master/LICENSE">
+        <dc:title>Apache 2.0 (Apache-2.0)</dc:title>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+  <g fill="none" stroke="#ffde96" stroke-width="4"><circle cx="24" cy="24" r="20"/><path stroke-linecap="round" d="M5 25h39"/><circle cx="19" cy="15" r="4"/><path stroke-linecap="round" d="M31 31h12m-9-14h8M25 37h14"/><path d="M40 11.998A19.9 19.9 0 0 1 44 24c0 7.808-4.475 14.572-11 17.865M4.4 20c-.262 1.292-.4 2.63-.4 4c0 1.727.219 3.402.63 5"/></g>
+</svg>
